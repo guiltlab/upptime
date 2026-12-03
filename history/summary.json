@@ -4,16 +4,16 @@
     "url": "$EMBED_PLAYER",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "radio-stream",
-    "status": "down",
-    "uptime": "99.01%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.81%",
-    "uptimeYear": "98.92%",
-    "time": 1483,
-    "timeDay": 19514,
-    "timeWeek": 3674,
-    "timeMonth": 2302,
+    "status": "up",
+    "uptime": "99.00%",
+    "uptimeDay": "83.81%",
+    "uptimeWeek": "97.69%",
+    "uptimeMonth": "98.28%",
+    "uptimeYear": "98.87%",
+    "time": 1484,
+    "timeDay": 10420,
+    "timeWeek": 3380,
+    "timeMonth": 2272,
     "timeYear": 1436,
     "dailyMinutesDown": {
       "2026-01-27": 33,
@@ -35,7 +35,8 @@
       "2026-10-22": 263,
       "2026-10-27": 733,
       "2026-10-26": 762,
-      "2026-11-17": 521
+      "2026-11-17": 521,
+      "2026-12-03": 233
     }
   },
   {
@@ -49,10 +50,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 233,
-    "timeDay": 0,
-    "timeWeek": 248,
-    "timeMonth": 297,
+    "time": 232,
+    "timeDay": 202,
+    "timeWeek": 242,
+    "timeMonth": 293,
     "timeYear": 215,
     "dailyMinutesDown": {
       "2025-12-20": 20
@@ -70,10 +71,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 133,
-    "timeDay": 0,
+    "timeDay": 120,
     "timeWeek": 118,
     "timeMonth": 120,
-    "timeYear": 122,
+    "timeYear": 121,
     "dailyMinutesDown": {}
   }
 ]
